@@ -6,7 +6,9 @@
 
 Entry for make.fun's "The Funniest One-Line Excuse Your Alarm Clock Gave for
 Not Waking You" bounty: a small Python program that writes one funny line
-(at most 160 characters) in the alarm clock's own guilty voice.
+(at most 160 characters) in the alarm clock's own voice. Rebuild: after nine
+snooze-slams the alarm retaliates, letting its owner sleep through his
+7 a.m. wedding and texting the bride from his phone.
 
 ## Run
 
@@ -16,3 +18,5 @@ python3 main.py
 
 Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
 Standard library only, deterministic, no network or model calls.
+Verified grader-style: `python3 -P -s main.py` from `/` writes the
+149-character line.

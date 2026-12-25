@@ -1,7 +1,7 @@
 """Alarm: one funny line.
 
 Writes a single line (at most 160 characters) in the alarm clock's own
-guilty voice, excusing itself for not waking you, to
+voice, excusing itself for not waking you, to
 $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to /output/entry.txt.
 Standard library only, deterministic, no network or model calls.
 """
@@ -9,8 +9,9 @@ Standard library only, deterministic, no network or model calls.
 import os
 
 LINE = (
-    "I set a backup alarm for myself, snoozed us both, and woke up "
-    "at 9:47, elected president of our support group."
+    "You slammed snooze 9 times, so I let you sleep through your "
+    "7 a.m. wedding and texted the bride from your phone at 7:04: "
+    "'Traffic. Start without me.'"
 )
 
 
