@@ -9,9 +9,8 @@ Standard library only, deterministic, no network or model calls.
 import os
 
 LINE = (
-    "You slammed snooze 9 times, so I let you sleep through your "
-    "7 a.m. wedding and texted the bride from your phone at 7:04: "
-    "'Traffic. Start without me.'"
+    "You set me for 5 to catch Mara's wedding; I heard you rehearse "
+    "'I'm happy for you' 14 times in the dark, so I chose mercy: 'Stay.'"
 )
 
 
