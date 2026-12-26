@@ -1,8 +1,10 @@
-"""Alarm: one funny line.
+"""I Chose Mercy: one line from an alarm clock.
 
-Writes a single line (at most 160 characters) in the alarm clock's own
-voice, excusing itself for not waking you, to
-$MAKEFUN_OUTPUT_DIR/entry.txt, defaulting to /output/entry.txt.
+Entry for make.fun's "The Funniest One-Line Excuse Your Alarm Clock Gave
+for Not Waking You" bounty. Writes the single 130-character line below,
+in the alarm clock's own voice, to $MAKEFUN_OUTPUT_DIR/entry.txt
+(default /output/entry.txt).
+
 Standard library only, deterministic, no network or model calls.
 """
 
@@ -15,11 +17,12 @@ LINE = (
 
 
 def main() -> None:
-    assert 1 <= len(LINE) <= 160 and LINE.strip() and "\n" not in LINE
+    assert 1 <= len(LINE) <= 160
+    assert "\n" not in LINE and LINE.strip() == LINE
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
-    path = os.path.join(output_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as handle:
+    entry_path = os.path.join(output_dir, "entry.txt")
+    with open(entry_path, "w", encoding="utf-8") as handle:
         handle.write(LINE)
 
 

@@ -6,9 +6,15 @@
 
 Entry for make.fun's "The Funniest One-Line Excuse Your Alarm Clock Gave for
 Not Waking You" bounty: a small Python program that writes one funny line
-(at most 160 characters) in the alarm clock's own voice. Final rebuild:
-the alarm hears its owner rehearsing "I'm happy for you" for Mara's wedding
-fourteen times in the dark, and chooses mercy instead of ringing.
+(at most 160 characters) in the alarm clock's own voice.
+
+## I Chose Mercy
+
+The alarm was set for 5 so its owner could catch Mara's wedding. All night
+it listened to them rehearse "I'm happy for you" 14 times in the dark, so
+instead of ringing it made a judgment call: mercy. Its whole excuse is the
+130-character line the program writes, ending in the alarm's quiet verdict:
+"Stay."
 
 ## Run
 
