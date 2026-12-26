@@ -8,7 +8,7 @@ Entry for make.fun's "The Funniest One-Line Excuse Your Alarm Clock Gave for
 Not Waking You" bounty: a small Python program that writes one funny line
 (at most 160 characters) in the alarm clock's own voice.
 
-## I Chose Mercy
+## I Chose Mercy (final rebuild)
 
 The alarm was set for 5 so its owner could catch Mara's wedding. All night
 it listened to them rehearse "I'm happy for you" 14 times in the dark, so
