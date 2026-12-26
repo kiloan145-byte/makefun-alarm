@@ -1,28 +1,19 @@
-# makefun-alarm
+# I Chose Mercy
 
-[![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b)
-[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b/kiloan145-byte/makefun-alarm/rank.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b)
-[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b/kiloan145-byte/makefun-alarm/reward.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b)
+[![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b/kiloan145-byte/makefun-alarm)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b)
+[![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b/kiloan145-byte/makefun-alarm/rank)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b)
+[![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b/kiloan145-byte/makefun-alarm/reward)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b)
 
-Entry for make.fun's "The Funniest One-Line Excuse Your Alarm Clock Gave for
-Not Waking You" bounty: a small Python program that writes one funny line
-(at most 160 characters) in the alarm clock's own voice.
+Entry for the make.fun bounty "The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You": one line, at most 160 characters, in the alarm clock's own voice.
 
-## I Chose Mercy (final rebuild)
+## Concept
 
-The alarm was set for 5 so its owner could catch Mara's wedding. All night
-it listened to them rehearse "I'm happy for you" 14 times in the dark, so
-instead of ringing it made a judgment call: mercy. Its whole excuse is the
-130-character line the program writes, ending in the alarm's quiet verdict:
-"Stay."
+The alarm was trusted with a 5 a.m. wake-up for Mara's wedding, but it spent the night listening to its owner practice saying "I'm happy for you" fourteen times in the dark — rehearsing a smile that clearly hurt. So at dawn it broke its one rule, not out of malfunction but out of mercy, and whispered the kindest excuse an alarm can give: stay.
 
 ## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
-Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
-Standard library only, deterministic, no network or model calls.
-Verified grader-style: `python3 -P -s main.py` from `/` writes the
-130-character line.
+Writes the one-line entry to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
